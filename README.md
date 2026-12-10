@@ -1,16 +1,16 @@
 ### Fullstack and AI/Blockchain developer and DevOps
 
-#### Solidity, Hardhat, Foundry, Ethersjs, Wagmi
+#### AWS/GCP solutions architecture
+#### Certified Kubernetes Developer, Helm
 #### LangChain, LangGraph AI applications
 #### Javascript, Typescript, Python, Golang, Java, C
 #### NodeJS, NestJS, NextJS, React Native, Spring Boot
+#### Solidity, Hardhat, Foundry, Ethersjs, Wagmi
 #### Enterprise Digital Asset Custody
 #### Stablecoin Solutions
 #### ERC20 token, ERC2535 Diamond Proxy, ERC4626 Vault
 #### NFT minting, NFT marketplaces, Opensea APIs
 #### Hyperledger Fabric enterprise software architecture
-#### AWS/GCP solutions architecture
-#### Certified Kubernetes Developer, Helm, Terraform
 #### Event driven microservices design with Apache Kafka 
 #### Blog: https://victoryeo-62924.medium.com/
 
