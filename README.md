@@ -1,4 +1,4 @@
-### Fullstack and AI/Blockchain developer and DevOps
+### AI/Blockchain developer and DevOps
 
 #### AWS/GCP solutions architecture
 #### Certified Kubernetes Developer, Helm
